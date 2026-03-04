@@ -1,0 +1,200 @@
+.sidebar-filter {
+    background-color: var(--color-bg-surface);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border);
+    padding: var(--spacing-md);
+    position: sticky;
+    top: 130px;
+    /* Below navbar */
+}
+
+.filter-section {
+    padding-bottom: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.filter-section:last-child {
+    padding-bottom: 0;
+    margin-bottom: 0;
+    border-bottom: none;
+}
+
+.filter-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+    margin-bottom: var(--spacing-md);
+}
+
+/* Category List */
+.filter-list.categories li {
+    margin-bottom: 8px;
+}
+
+.filter-list.categories a {
+    font-size: 13px;
+    color: var(--color-text-secondary);
+    transition: color var(--transition-fast);
+}
+
+.filter-list.categories a:hover {
+    color: var(--color-brand);
+}
+
+.filter-list.categories a.active {
+    font-weight: 700;
+    color: var(--color-brand);
+}
+
+/* Checks List */
+.search-brand {
+    margin-bottom: var(--spacing-sm);
+}
+
+.search-brand input {
+    width: 100%;
+    padding: 8px 12px;
+    background-color: var(--color-bg-body);
+    border: 1px solid transparent;
+    border-radius: var(--radius-sm);
+    font-size: 12px;
+    outline: none;
+}
+
+.search-brand input:focus {
+    border-color: var(--color-border);
+}
+
+.filter-list.checks li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+    font-size: 13px;
+    color: var(--color-text-secondary);
+}
+
+.checkbox-label input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+
+.checkmark {
+    height: 18px;
+    width: 18px;
+    background-color: var(--color-bg-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    margin-right: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all var(--transition-fast);
+}
+
+.checkbox-label:hover input~.checkmark {
+    border-color: var(--color-brand);
+}
+
+.checkbox-label input:checked~.checkmark {
+    background-color: var(--color-brand);
+    border-color: var(--color-brand);
+}
+
+.checkbox-label input:checked~.checkmark:after {
+    content: "";
+    width: 4px;
+    height: 8px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+    margin-bottom: 2px;
+}
+
+.label-text {
+    transition: color var(--transition-fast);
+}
+
+.checkbox-label input:checked~.label-text {
+    color: var(--color-brand);
+}
+
+.item-count {
+    font-size: 12px;
+    color: var(--color-text-light);
+}
+
+/* Price Inputs */
+.price-inputs {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.price-input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    appearance: none;
+    outline: none;
+}
+
+.price-input:focus {
+    border-color: var(--color-brand);
+}
+
+.price-submit {
+    background-color: var(--color-brand);
+    color: white;
+    padding: 8px 12px;
+    border-radius: var(--radius-sm);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.price-submit:hover {
+    background-color: var(--color-brand-hover);
+}
+
+/* Size Grid */
+.size-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.size-btn {
+    border: 1px solid var(--color-border);
+    background-color: var(--color-bg-surface);
+    color: var(--color-text-secondary);
+    padding: 6px 0;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    font-weight: 500;
+    transition: all var(--transition-fast);
+}
+
+.size-btn:hover {
+    border-color: var(--color-brand);
+    color: var(--color-brand);
+}
+
+.size-btn.active {
+    border-color: var(--color-brand);
+    color: var(--color-brand);
+    background-color: rgba(242, 122, 26, 0.05);
+    /* very light orange */
+}

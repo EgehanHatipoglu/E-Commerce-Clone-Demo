@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+.DS_Store
+*.class
+*.jar
+*.war
+*.ear
+out/
+.idea/
+.vscode/
+*.log
+*.sqlite
+*.db
